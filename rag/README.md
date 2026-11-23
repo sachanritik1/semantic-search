@@ -261,7 +261,6 @@ pytest
 | `RERANK_TOP_K` | `8` | Chunks passed to the LLM after reranking |
 | `RERANK_MIN_RELEVANCE` | `4.0` | Relevance threshold applied to rerank scores |
 | `ENHANCER_MODEL` | `openai/gpt-oss-20b` | Model used for query expansion |
-| `ENABLE_REASONING` | `false` | Enable reasoning mode where supported |
 | `PROMPT_CACHE_ENABLED` | `true` | Provider-native prompt prefix caching (OpenAI / Gemini / OpenRouter) |
 | `PROMPT_CACHE_VERSION` | `v1` | Bump to invalidate provider prompt caches after changing system prompts |
 | `LLM_PRICING_JSON_PATH` | _(unset)_ | Optional path to a JSON file overriding/extending built-in model pricing |
